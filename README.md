@@ -16,7 +16,7 @@
 - 📚 Apasionado por el aprendizaje continuo.
 - 💼 Actualizaciones en [LinkedIn](https://www.linkedin.com/in/aledjv/).
 - 🕊️ Pensamientos en [X](https://twitter.com/v_alediaz_/).
-- 📫 Contacto: victor.diaz.jauregui@mi.unc.edu.ar
+- 📫 Contacto: victor.diaz.jauregui@gmail.com
 
 <br clear="both">
 
