@@ -61,12 +61,12 @@ Currently, I'm also involved in business development and technology operations a
 ## GitHub Analytics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=VictorDiazJauregui&show_icons=true&theme=github_dark&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VictorDiazJauregui&layout=compact&theme=github_dark&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=VictorDiazJauregui&show_icons=true&theme=github_dark&hide_border=true&count_private=true&include_all_commits=true&nocache=20261214" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VictorDiazJauregui&layout=compact&theme=github_dark&hide_border=true&count_private=true&include_all_commits=true&nocache=20261214" />
 </p>
 
 <p align="center">
-  <img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=VictorDiazJauregui&theme=github-dark-blue&hide_border=true" />
+  <img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=VictorDiazJauregui&theme=github-dark-blue&hide_border=true&nocache=20261214" />
 </p>
 
 ---
